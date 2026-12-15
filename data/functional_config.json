@@ -1,0 +1,17 @@
+{
+  "active_clients": 100,
+  "honest_clients": 87,
+  "malicious_clients": 3,
+  "dropout_clients": 10,
+  "rounds": 9,
+  "update_dimension": 32,
+  "registration_depth": 9,
+  "blacklist_window": 7,
+  "empty_profile": "d9/u0_b0",
+  "blacklist_profile_during_ban": "d9/u1_b3",
+  "prover_backend": "rapidsnark",
+  "verifier_backend": "native",
+  "master_seed": 2026111701,
+  "committee_size": 3,
+  "recovery_threshold": 2
+}

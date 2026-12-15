@@ -1,0 +1,8 @@
+varied_parameter,clients,update_dimension,proof_generation_ms,verification_ms_per_proof,upload_kb_per_client
+clients,10,10000,190.6,32.92,170.3
+clients,50,10000,193.0,29.11,170.3
+clients,100,10000,196.1,29.79,170.3
+clients,500,10000,202.2,30.76,170.3
+update_dimension,50,1000,211.6,33.48,20.5
+update_dimension,50,10000,212.7,35.84,170.3
+update_dimension,50,100000,215.1,42.46,1668.2

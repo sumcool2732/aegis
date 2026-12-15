@@ -1,0 +1,10 @@
+round,accepted_count,rejected_count,dropout_count,blacklist_records,proofs_generated,proofs_verified,failed_proofs,aggregate_check
+1,87,3,10,0,93,93,3,PASS
+2,87,3,10,3,90,90,3,PASS
+3,87,3,10,3,90,90,3,PASS
+4,87,3,10,3,90,90,3,PASS
+5,87,3,10,3,90,90,3,PASS
+6,87,3,10,3,90,90,3,PASS
+7,87,3,10,3,90,90,3,PASS
+8,87,3,10,3,90,90,3,PASS
+9,90,0,10,0,90,90,0,PASS

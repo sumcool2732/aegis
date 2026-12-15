@@ -1,0 +1,10 @@
+scheme,dataset_model_configuration,client_time_s,communication_mb,source
+OPA,MNIST,0.081,0.149,Aegis manuscript Table 2
+OPA,CIFAR-10S,0.381,0.777,Aegis manuscript Table 2
+OPA,CIFAR-10L,2.572,3.370,Aegis manuscript Table 2
+WhiteCloak,MNIST,8.07,5.71,WhiteCloak Table II
+WhiteCloak,CIFAR-10S,20.23,11.23,WhiteCloak Table II
+WhiteCloak,CIFAR-10L,101.86,78.00,WhiteCloak Table II
+Aegis,MNIST,0.449,0.200,Aegis manuscript Table 2
+Aegis,CIFAR-10S,0.833,1.037,Aegis manuscript Table 2
+Aegis,CIFAR-10L,3.856,4.494,Aegis manuscript Table 2
